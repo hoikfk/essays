@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«Великая красота»: элегия Риму и «всего лишь трюк»</title>
+<meta name="description" content="Фильм Соррентино только притворяется парадом красивых кадров. На деле это строгий текст о том, как из шума рождается речь.">
+<meta property="og:title" content="«Великая красота»: элегия Риму и «всего лишь трюк»">
+<meta property="og:description" content="Фильм Соррентино только притворяется парадом красивых кадров. На деле это строгий текст о том, как из шума рождается речь.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3ead8;
+    --bg-soft:#ece0c9;
+    --ink:#2a2017;
+    --ink-soft:#5c4c3b;
+    --accent:#9a4a22;
+    --accent-quote:#8a4320;
+    --rule:#d8c7a6;
+    --shadow:rgba(60,40,20,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#17130d;
+      --bg-soft:#1f190f;
+      --ink:#e9dcc3;
+      --ink-soft:#b6a583;
+      --accent:#d2a059;
+      --accent-quote:#d6a658;
+      --rule:#3a3122;
+      --shadow:rgba(0,0,0,.4);
+    }
+  }
+  html[data-theme="light"]{
+    --bg:#f3ead8;--bg-soft:#ece0c9;--ink:#2a2017;--ink-soft:#5c4c3b;
+    --accent:#9a4a22;--accent-quote:#8a4320;--rule:#d8c7a6;--shadow:rgba(60,40,20,.10);
+  }
+  html[data-theme="dark"]{
+    --bg:#17130d;--bg-soft:#1f190f;--ink:#e9dcc3;--ink-soft:#b6a583;
+    --accent:#d2a059;--accent-quote:#d6a658;--rule:#3a3122;--shadow:rgba(0,0,0,.4);
+  }
+
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"PT Serif",Georgia,"Times New Roman",serif;
+    font-size:19px;
+    line-height:1.72;
+    transition:background .4s ease,color .4s ease;
+    background-image:radial-gradient(1200px 600px at 100% -10%,var(--bg-soft),transparent 60%);
+  }
+  @media (max-width:600px){ body{font-size:17.5px;} }
+
+  .wrap{max-width:40rem;margin:0 auto;padding:0 1.4rem 5rem;}
+
+  /* theme toggle */
+  .toggle{
+    position:fixed;top:1rem;right:1rem;z-index:10;
+    width:42px;height:42px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--bg-soft);color:var(--ink-soft);
+    border:1px solid var(--rule);cursor:pointer;
+    box-shadow:0 2px 10px var(--shadow);
+    transition:color .3s,background .3s,border-color .3s;
+  }
+  .toggle:hover{color:var(--accent);}
+  .toggle svg{width:20px;height:20px;display:none;}
+  html[data-theme="light"] .toggle .moon,
+  :root:not([data-theme]) .toggle .moon{display:block;}
+  html[data-theme="dark"] .toggle .sun{display:block;}
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme]) .toggle .moon{display:none;}
+    :root:not([data-theme]) .toggle .sun{display:block;}
+  }
+
+  header.masthead{padding:4.5rem 0 1.6rem;border-bottom:1px solid var(--rule);}
+  @media (max-width:600px){ header.masthead{padding:3.4rem 0 1.3rem;} }
+
+  .kicker{
+    font-family:"PT Serif",serif;font-style:italic;
+    color:var(--accent);font-size:.92rem;letter-spacing:.02em;
+    margin:0 0 1.1rem;
+  }
+  h1{
+    font-family:"Playfair Display",Georgia,serif;
+    font-weight:900;line-height:1.08;
+    font-size:clamp(2.3rem,7.2vw,3.5rem);
+    margin:0 0 1rem;letter-spacing:-.01em;
+  }
+  .lead{
+    font-size:1.2rem;line-height:1.6;color:var(--ink-soft);
+    margin:0 0 1.5rem;
+  }
+  @media (max-width:600px){ .lead{font-size:1.1rem;} }
+  .meta{
+    font-size:.88rem;color:var(--ink-soft);
+    font-style:italic;margin:0;
+  }
+  .meta b{font-style:normal;font-weight:700;color:var(--ink);}
+
+  article{padding-top:2.2rem;}
+  article p{margin:0 0 1.2rem;}
+
+  h2{
+    font-family:"Playfair Display",Georgia,serif;
+    font-weight:700;line-height:1.18;
+    font-size:clamp(1.5rem,4.2vw,1.85rem);
+    margin:2.8rem 0 1rem;
+  }
+  h2::before{
+    content:"";display:block;width:2.4rem;height:2px;
+    background:var(--accent);margin-bottom:.9rem;opacity:.75;
+  }
+
+  .dropcap::first-letter{
+    font-family:"Playfair Display",Georgia,serif;
+    font-weight:900;float:left;
+    font-size:3.9rem;line-height:.78;
+    padding:.35rem .6rem .1rem 0;color:var(--accent);
+  }
+
+  figure.pull{margin:2.2rem 0;padding:0;}
+  figure.pull blockquote{
+    margin:0;padding:.2rem 0 .2rem 1.4rem;
+    border-left:3px solid var(--accent);
+    font-family:"Playfair Display",Georgia,serif;
+    font-style:italic;font-weight:500;
+    font-size:clamp(1.3rem,3.6vw,1.6rem);
+    line-height:1.34;color:var(--accent-quote);
+  }
+
+  em,i{font-style:italic;}
+
+  .closer{
+    margin-top:2.8rem;padding-top:1.6rem;border-top:1px solid var(--rule);
+  }
+  .tldr{
+    background:var(--bg-soft);border:1px solid var(--rule);
+    border-radius:4px;padding:1.4rem 1.5rem;margin:1.6rem 0 0;
+  }
+  .tldr h3{
+    font-family:"Playfair Display",Georgia,serif;font-weight:700;
+    font-size:1.1rem;margin:0 0 .8rem;letter-spacing:.01em;
+  }
+  .tldr ul{margin:0;padding:0;list-style:none;}
+  .tldr li{
+    position:relative;padding-left:1.4rem;margin:0 0 .85rem;
+    font-size:.98rem;line-height:1.55;
+  }
+  .tldr li:last-child{margin-bottom:0;}
+  .tldr li::before{
+    content:"";position:absolute;left:0;top:.62em;
+    width:.5rem;height:.5rem;border:1.5px solid var(--accent);
+    border-radius:50%;
+  }
+
+  .sign{
+    margin-top:3rem;font-style:italic;color:var(--ink-soft);
+    font-size:.9rem;text-align:center;
+  }
+
+  /* entrance */
+  @media (prefers-reduced-motion: no-preference){
+    .reveal{opacity:0;transform:translateY(14px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards;}
+    .d1{animation-delay:.05s}.d2{animation-delay:.18s}
+    .d3{animation-delay:.31s}.d4{animation-delay:.44s}
+    @keyframes rise{to{opacity:1;transform:none;}}
+  }
+</style>
+</head>
+<body>
+<button class="toggle" id="themeToggle" aria-label="Переключить тему" title="Светлая / тёмная тема">
+  <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
+  <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5z"/></svg>
+</button>
+
+<div class="wrap">
+  <header class="masthead">
+    <p class="kicker reveal d1">Кино · перечитывая финал</p>
+    <h1 class="reveal d1">«Великая&nbsp;красота»: элегия Риму и «всего лишь&nbsp;трюк»</h1>
+    <p class="lead reveal d2">Фильм Соррентино только притворяется парадом красивых кадров. На&nbsp;деле это строго выстроенный текст о&nbsp;том, что сказать о&nbsp;красоте можно лишь через её «редкие, чахлые проблески» — и&nbsp;только с&nbsp;помощью «трюка», искусства, которое честно признаёт себя трюком.</p>
+    <p class="meta reveal d3">по фильму <b>Паоло Соррентино</b> — «Великая красота» (La&nbsp;grande bellezza, 2013) · чтение ~7&nbsp;минут</p>
+  </header>
+
+  <article>
+    <h2 class="reveal">Сатира, которая заново зачаровывает Рим</h2>
+    <p class="dropcap">Фильм вышел, когда Италия подводила итоги двух десятилетий берлусконизма. Визуальный избыток, унаследованный от&nbsp;Феллини, работает здесь в&nbsp;обе стороны: это и&nbsp;сатира на&nbsp;светский Рим конца эпохи, и&nbsp;способ заново «зачаровать» город. Оператор Лука Бигацци высказывался жёстче режиссёра: в&nbsp;Италии фильм «ненавидели», потому что изображённый ужас касался всех — интеллектуалов, политиков, художников, писателей. Сам Соррентино прямой политической задачи не&nbsp;заявлял и&nbsp;замечал, что громче всех открещиваются от&nbsp;этого спектакля те, кто глубже всех в&nbsp;него вовлечён.</p>
+    <p>Джеп Гамбарделла (Тони Сервилло) приехал в&nbsp;Рим из&nbsp;Неаполя в&nbsp;26&nbsp;лет, написал единственный роман и&nbsp;с&nbsp;тех пор живёт «королём светской жизни». Фильм открывается его 65-летием — вечеринкой на&nbsp;террасе с&nbsp;видом на&nbsp;Колизей, а&nbsp;запускает сюжет смерть Элизы, первой любви Джепа. Дальше действие идёт не&nbsp;по&nbsp;причинно-следственной цепи, а&nbsp;«станциями»: перформансы, похороны, ночные палаццо, исчезающий жираф, визит столетней «Святой». Почти каждая линия обрывается уходом. Композиция кольцевая: фильм открывается смертью туриста и&nbsp;заканчивается словом «смерть», с&nbsp;которого начнётся будущая книга героя.</p>
+
+    <h2>Красота как то, чего нет</h2>
+    <p>Название работает сразу на&nbsp;трёх уровнях: это этикетка туристического Рима, предмет экзистенциального поиска («Cercavo la&nbsp;grande bellezza, ma&nbsp;non l’ho trovata») и&nbsp;свойство самого фильма, который эту красоту постоянно производит. Филиппо Ла&nbsp;Порта писал об&nbsp;«отступлении великой красоты»: она уходит из&nbsp;современного искусства, из&nbsp;религии, из&nbsp;литературного дара героя, из&nbsp;подтянутых пластикой лиц. Убежищем ей остаются купола, увиденные через замочную скважину, барочное небо и&nbsp;воспоминание о&nbsp;любви.</p>
+    <p>В&nbsp;фильме два Рима. Первый — тесная, шумная, залитая искусственным светом столица Джепа. Второй — пустое, подчёркнуто театральное пространство у&nbsp;памятников, снятое на&nbsp;рассвете под хоралы; туда попадают через взгляд, и&nbsp;там взгляд может вызвать превращение, вплоть до&nbsp;смерти. Уже в&nbsp;прологе турист фотографирует панораму — и&nbsp;падает замертво. Рим смертелен для того, кто потребляет его через объектив.</p>
+    <p>Главный лейтмотив — вода, и&nbsp;смысл её меняется по&nbsp;ходу: барочный фонтан пролога, нарисованное море на&nbsp;потолке спальни Джепа, настоящее море острова юности, наконец — текущий Тибр в&nbsp;титрах. Путь от&nbsp;стоячей воды через иллюзию к&nbsp;реке повторяет путь героя от&nbsp;созерцания к&nbsp;письму.</p>
+
+    <h2>Жираф, фламинго и «трюк»</h2>
+    <p>Ночью в&nbsp;термах Каракаллы фокусник заставляет исчезнуть жирафа. Джеп просит заставить исчезнуть и&nbsp;его, но&nbsp;слышит в&nbsp;ответ, что это всего лишь трюк: умей фокусник исчезать по-настоящему, он&nbsp;давно исчез бы&nbsp;сам. Отсюда слово «trucco» перейдёт в&nbsp;последнюю фразу фильма.</p>
+    <p>Фламинго дают обратный жест — явление. Стая садится на&nbsp;террасу Джепа во&nbsp;время перелёта, и&nbsp;Святая дуновением поднимает птиц в&nbsp;небо. Объяснение её помощника — птицы мигрируют — нарочито бытовое: чудо не&nbsp;подтверждено и&nbsp;не&nbsp;опровергнуто. Жираф — иллюзия, которая признаёт себя иллюзией; фламинго — благодать, которой не&nbsp;нужны доказательства. Финальный монолог стоит ровно между ними.</p>
+
+    <figure class="pull">
+      <blockquote>«В&nbsp;конце концов, это всего лишь трюк. Да, всего лишь&nbsp;трюк».</blockquote>
+    </figure>
+
+    <h2>Взгляд «после»</h2>
+    <p>Связь с&nbsp;Феллини признают все, спорят лишь о&nbsp;её характере. Но&nbsp;Феллини для Соррентино — материал, а&nbsp;не&nbsp;образец. По&nbsp;Ла&nbsp;Порте, фильм ближе к&nbsp;«8½», чем к&nbsp;«Сладкой жизни»: творческое бесплодие, память детства, решение снова творить. По&nbsp;Долину — ближе к&nbsp;«Риму», интимному портрету города, написанному таким же приезжим.</p>
+    <p>Своеобразие — в&nbsp;позиции «после». Марчелло из&nbsp;«Сладкой жизни» стоит «в&nbsp;середине пути», Джеп — уже за&nbsp;чертой: он&nbsp;не&nbsp;влюблён, писателем уже побывал, кризис уже прожит. Фильм Феллини кончается немотой, фильм Соррентино — речью. Там, где Феллини изображал профанацию сакрального, Соррентино показывает его возвращение — не&nbsp;как веру, а&nbsp;как «символическую плотность» образа. Ностальгия здесь рефлексивная: она знает, что прошлое невозвратимо. Джеп не&nbsp;возвращает Элизу — он&nbsp;делает её началом текста.</p>
+
+    <h2>Что рвётся в переводе</h2>
+    <p>Для русского зрителя сверка с&nbsp;оригиналом открывает отдельный слой. Ключевые слова финала образуют связную сеть, и&nbsp;перевод, передающий их&nbsp;разными или смещёнными словами, рвёт рифмы, на&nbsp;которых держится философия картины.</p>
+    <p>«Precipitare» в&nbsp;рассказе о&nbsp;светской карьере значит «рухнуть» — лексика грехопадения; вариант «быстро преуспел» превращает признание в&nbsp;историю успеха. «Mondano» — одновременно «светский» и, в&nbsp;церковном словаре, «мирской»; эта омонимия готовит встречу со&nbsp;Святой и&nbsp;в&nbsp;переводе теряется. «Sparuti incostanti sprazzi» — «редкие, непостоянные, чахлые проблески», а&nbsp;не&nbsp;«лёгкие и&nbsp;беспорядочные вспышки»: красота здесь скудна, а&nbsp;не&nbsp;ослепительна. Самый существенный сдвиг — «altrove»: «по&nbsp;ту сторону» превращают в&nbsp;«потом», и&nbsp;метафизический отказ Джепа говорить о&nbsp;трансцендентном подменяется равнодушием к&nbsp;будущему. Наконец, «trucco» нужно переводить единообразно — «трюк», иначе пропадает перекличка с&nbsp;жирафом и&nbsp;с&nbsp;защитной подушкой перформансистки.</p>
+    <p>Смысл финала в&nbsp;том, что искусство признаёт себя иллюзией — но&nbsp;только иллюзия способна поднять погребённые «проблески» из-под «бла-бла-бла». Здесь сходятся прустовское «обретённое время» и&nbsp;селиновское «всё выдумано». Марчелло у&nbsp;Феллини так и&nbsp;не&nbsp;слышит зовущую его девочку сквозь шум прибоя; Джеп свой голос находит — это голос рассказчика.</p>
+
+    <figure class="pull">
+      <blockquote>«Редкие, непостоянные, чахлые проблески&nbsp;красоты».</blockquote>
+    </figure>
+
+    <section class="closer">
+      <p>Можно ли говорить о&nbsp;красоте, когда та&nbsp;стала товаром, фоном и&nbsp;туристическим маршрутом? Ответ фильма двойствен, и&nbsp;в&nbsp;этом его суть. Святая не&nbsp;объясняет, а&nbsp;показывает. Первая любовь не&nbsp;возвращается, а&nbsp;становится первой фразой романа. Рим не&nbsp;спасает — но&nbsp;и&nbsp;не&nbsp;перестаёт быть прекрасным.</p>
+
+      <div class="tldr">
+        <h3>Если коротко</h3>
+        <ul>
+          <li>Красота существует лишь как «редкие, чахлые проблески» под «бла-бла-бла», и&nbsp;дойти до&nbsp;неё можно только через «трюк» — искусство, честно признающее себя трюком.</li>
+          <li>Феллини здесь материал, а&nbsp;не&nbsp;образец: это взгляд «после», рефлексивная элегия, где сакральное возвращается не&nbsp;как вера, а&nbsp;как плотность образа.</li>
+          <li>Русский перевод рвёт сеть ключевых слов — sensibilità, mondano, sprazzi, altrove, trucco; восстановишь её — и&nbsp;видно, что это не&nbsp;каталог красивых кадров, а&nbsp;строгий текст о&nbsp;том, как из&nbsp;шума рождается речь.</li>
+        </ul>
+      </div>
+
+      <p class="sign">— заметки о&nbsp;пересмотре</p>
+    </section>
+  </article>
+</div>
+
+<script>
+  (function(){
+    var root=document.documentElement;
+    var btn=document.getElementById('themeToggle');
+    try{
+      var saved=localStorage.getItem('gb-theme');
+      if(saved==='light'||saved==='dark'){root.setAttribute('data-theme',saved);}
+    }catch(e){}
+    function current(){
+      var attr=root.getAttribute('data-theme');
+      if(attr)return attr;
+      return window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+    }
+    btn.addEventListener('click',function(){
+      var next=current()==='dark'?'light':'dark';
+      root.setAttribute('data-theme',next);
+      try{localStorage.setItem('gb-theme',next);}catch(e){}
+    });
+  })();
+</script>
+</body>
+</html>

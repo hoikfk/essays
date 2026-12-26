@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мессия, который знает свой финал: перед «Дюной: Часть третья»</title>
+<meta name="description" content="Путеводитель перед просмотром третьей «Дюны» Дени Вильнёва: что известно официально, что переходит из дилогии, чем роман «Мессия Дюны» опровергает первую книгу и на что смотреть в зале.">
+<meta property="og:title" content="Мессия, который знает свой финал: перед «Дюной: Часть третья»">
+<meta property="og:description" content="Путеводитель перед просмотром третьей «Дюны» Дени Вильнёва: что известно официально, что переходит из дилогии, чем роман «Мессия Дюны» опровергает первую книгу и на что смотреть в зале.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ===== Палитра: известняк, охра, жжёная бронза — цветокоррекция «Дюны» ===== */
+:root{
+  --bg:#e9e2d4; --bg-2:#ded5c4; --fg:#1c1813; --muted:#6a5f4e; --line:#cfc4ae;
+  --accent:#92441c;            /* один акцент: ссылки, метки, таймкоды */
+  --screen:#121110; --screen-fg:#ece4d4; --screen-muted:#a2967f; /* шапка-«экран», всегда тёмная */
+  --f-display:"Oswald","Arial Narrow",sans-serif;
+  --f-body:"Literata",Georgia,"Times New Roman",serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"Courier New",monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#17140f; --bg-2:#1f1b15; --fg:#e8e0cf; --muted:#a79a85; --line:#332d24;
+  --accent:#d98b4a; --screen:#0d0b08; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#17140f; --bg-2:#1f1b15; --fg:#e8e0cf; --muted:#a79a85; --line:#332d24;
+  --accent:#d98b4a; --screen:#0d0b08; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:400 19px/1.7 var(--f-body);-webkit-font-smoothing:antialiased;
+  font-variant-numeric:oldstyle-nums}
+@media (max-width:600px){body{font-size:17.5px}}
+a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ===== Шапка-кадр ===== */
+.frame{background:var(--screen);color:var(--screen-fg);position:relative;overflow:hidden}
+.frame::before{ /* виньетка и зерно плёнки */
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(120% 90% at 50% 40%,transparent 40%,rgba(0,0,0,.55) 100%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+.frame-inner{position:relative;max-width:72rem;margin:0 auto;
+  padding:clamp(56px,10vw,120px) 22px clamp(44px,7vw,84px);
+  min-height:min(88vh,calc(100vw / 2.39 + 180px));
+  display:flex;flex-direction:column;justify-content:flex-end}
+.frame .bars{position:absolute;left:0;right:0;height:clamp(14px,3vw,34px);background:#000}
+.frame .bars.top{top:0}.frame .bars.bottom{bottom:0}
+.tag{font:500 12px/1 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;
+  color:var(--screen-muted);margin:0 0 22px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.tag .mode{color:var(--screen);background:var(--screen-fg);padding:6px 9px 5px}
+.tag .mode.spoil{background:var(--accent);color:#fff}
+h1{font-family:var(--f-display);font-weight:500;text-transform:uppercase;
+  font-size:clamp(38px,8.4vw,96px);line-height:.98;letter-spacing:.005em;
+  margin:0 0 26px;max-width:16ch;text-wrap:balance}
+.lead{font-size:clamp(18px,2.2vw,22px);line-height:1.55;margin:0 0 34px;max-width:38rem;color:var(--screen-fg)}
+.credits{font:400 13px/1.7 var(--f-mono);color:var(--screen-muted);letter-spacing:.04em;margin:0;
+  border-top:1px solid rgba(255,255,255,.14);padding-top:16px;max-width:38rem}
+.credits b{font-weight:500;color:var(--screen-fg)}
+
+.theme{position:absolute;top:clamp(26px,4vw,48px);right:22px;z-index:2;
+  font:500 11px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;
+  background:transparent;color:var(--screen-muted);border:1px solid rgba(255,255,255,.22);
+  padding:8px 10px;cursor:pointer}
+.theme:hover{color:var(--screen-fg)}
+
+/* ===== Текст ===== */
+.wrap{max-width:42rem;margin:0 auto;padding:0 22px}
+.notice{margin:44px 0 0;padding:16px 18px;border-left:3px solid var(--accent);background:var(--bg-2);
+  font-size:16px;line-height:1.6}
+.notice b{font:500 12px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
+  display:block;margin-bottom:8px}
+
+.toc{margin:44px 0 8px;padding:0;font-size:16px}
+.toc p{font:500 12px/1 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.toc ol{list-style:none;margin:0;padding:0;columns:2 17rem;column-gap:28px}
+.toc li{break-inside:avoid;padding:5px 0;border-top:1px solid var(--line);display:flex;gap:10px}
+.toc li span{font:400 13px/1.9 var(--f-mono);color:var(--muted);flex:none}
+.toc a{color:var(--fg);text-decoration:none}.toc a:hover{color:var(--accent)}
+
+section{margin-top:72px}
+.kicker{font:500 12px/1 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+h2{font-family:var(--f-display);font-weight:500;font-size:clamp(27px,4.4vw,38px);line-height:1.12;
+  margin:0 0 24px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-family:var(--f-body);font-weight:600;font-size:1.06em;margin:36px 0 10px}
+p{margin:0 0 1.05em}
+.first::first-letter{font-family:var(--f-display);font-weight:500;float:left;font-size:4.2em;line-height:.82;
+  padding:.06em .1em 0 0;color:var(--accent)}
+sup.ref a{font:500 .62em/1 var(--f-mono);text-decoration:none;padding:0 .12em;vertical-align:super}
+
+/* Выносная цитата */
+.pull{margin:46px 0;padding:0;border:0}
+.pull p{font-family:var(--f-display);font-weight:400;font-size:clamp(24px,3.6vw,31px);line-height:1.25;margin:0;text-wrap:balance}
+.pull cite{display:block;margin-top:12px;font:400 13px/1.4 var(--f-mono);font-style:normal;color:var(--muted)}
+
+/* Сцена / реплика из фильма */
+.scene{margin:34px 0;padding:22px 22px 18px;background:var(--bg-2);border-top:2px solid var(--fg)}
+.scene .tc{font:500 12px/1 var(--f-mono);letter-spacing:.1em;color:var(--accent);margin:0 0 14px;display:flex;gap:12px;flex-wrap:wrap}
+.scene .tc span{color:var(--muted)}
+.scene blockquote{margin:0}
+.scene blockquote p{font-size:1.08em;line-height:1.55;margin:0 0 .5em}
+.scene .orig{font-style:italic;color:var(--muted);font-size:.95em}
+.scene figcaption{font:400 12.5px/1.5 var(--f-mono);color:var(--muted);margin-top:10px}
+.unchecked{font:500 11px/1 var(--f-mono);letter-spacing:.08em;color:var(--accent);border:1px solid var(--accent);padding:3px 5px;vertical-align:2px}
+
+/* Свёрнутый спойлер */
+details.spoiler{margin:26px 0;border:1px dashed var(--accent);padding:0 18px}
+details.spoiler summary{cursor:pointer;padding:14px 0;font:500 12px/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);list-style:none}
+details.spoiler summary::-webkit-details-marker{display:none}
+details.spoiler summary::before{content:"+ ";}
+details.spoiler[open] summary::before{content:"− ";}
+details.spoiler[open]{padding-bottom:6px}
+
+/* Вопросы к фильму (подготовка) */
+ol.questions{list-style:none;counter-reset:q;margin:0;padding:0}
+ol.questions li{counter-increment:q;position:relative;padding:0 0 0 52px;margin:0 0 26px}
+ol.questions li::before{content:counter(q,decimal-leading-zero);position:absolute;left:0;top:.1em;
+  font:500 15px/1.5 var(--f-mono);color:var(--accent)}
+ol.questions strong{display:block;font-weight:600;margin-bottom:4px}
+
+/* Словарь (подготовка) */
+dl.glossary{margin:0}
+dl.glossary dt{font-weight:600;margin-top:16px}
+dl.glossary dd{margin:2px 0 0;color:var(--fg)}
+
+table{width:100%;border-collapse:collapse;font-size:16px;margin:26px 0}
+th,td{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.table-scroll{overflow-x:auto}
+
+/* Итог и источники */
+.tldr{margin:80px 0 0;padding:28px 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--line)}
+.tldr h2{font-size:clamp(22px,3vw,26px);margin-bottom:16px}
+.tldr ul{margin:0;padding-left:1.1em}.tldr li{margin:0 0 10px}
+
+.sources{margin-top:64px;font-size:15px;line-height:1.55}
+.sources h2{font-size:clamp(20px,2.6vw,24px)}
+.sources ol{padding-left:2.2em;margin:0}
+.sources li{margin:0 0 10px;overflow-wrap:anywhere;scroll-margin-top:24px}
+.sources li:target{background:var(--bg-2);outline:6px solid var(--bg-2)}
+details.unverified{margin-top:34px;font-size:15px;color:var(--muted)}
+details.unverified summary{cursor:pointer;font:500 12px/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase}
+
+footer{margin:72px auto 0;padding:26px 22px 64px;max-width:42rem;font:400 13px/1.7 var(--f-mono);color:var(--muted);border-top:1px solid var(--line)}
+footer a{color:var(--muted)}
+
+@media (prefers-reduced-motion:no-preference){
+  .frame-inner>*{animation:fadein .9s ease both}
+  .frame-inner>:nth-child(2){animation-delay:.08s}.frame-inner>:nth-child(3){animation-delay:.18s}
+  .frame-inner>:nth-child(4){animation-delay:.28s}
+  .wrap{animation:fadein .9s .35s ease both}
+  @keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+}
+@media print{.theme,.frame::before{display:none}.frame{background:none;color:#000}}
+</style>
+</head>
+<body>
+
+<header class="frame">
+  <div class="bars top" aria-hidden="true"></div>
+  <button class="theme" type="button" aria-label="Переключить тему">Тема</button>
+  <div class="frame-inner">
+    <p class="tag"><span class="mode">Перед просмотром</span><span>~ 17 минут чтения</span></p>
+    <h1>Мессия, который знает свой финал</h1>
+    <p class="lead">Третья «Дюна» выросла из&nbsp;книги, которую Фрэнк Герберт задумал как опровержение первой. Поэтому к&nbsp;сеансу стоит готовить не&nbsp;память о&nbsp;сюжете, а&nbsp;способность смотреть на&nbsp;Пауля Атрейдеса критически: этой оптики требуют и&nbsp;роман, и&nbsp;сам Вильнёв.</p>
+    <p class="credits"><b>«Дюна: Часть третья»</b> (Dune: Part Three) · реж. Дени Вильнёв · 2026 · США · ок. 150 мин<br>Оператор Линус Сандгрен · композитор Ханс Циммер · по мотивам романа Фрэнка Герберта «Мессия Дюны»</p>
+  </div>
+  <div class="bars bottom" aria-hidden="true"></div>
+</header>
+
+<main class="wrap">
+
+  <p class="notice"><b>Граница спойлеров</b>Сведения актуальны на&nbsp;26 декабря 2026 года. О&nbsp;самом фильме здесь сказано только то, что есть в&nbsp;официальной аннотации, трейлерах и&nbsp;допремьерных интервью создателей: рецензии, синопсисы и&nbsp;разборы не&nbsp;открывались. Сюжет «Дюны» (2021) и&nbsp;«Дюны: Часть вторая» (2024) разобран открыто — вы&nbsp;их смотрели. Сюжет романа «Мессия Дюны» и&nbsp;экранизировавшего его мини-сериала «Дети Дюны» (2003) тоже раскрыт, но&nbsp;убран в&nbsp;свёрнутые блоки: открывать их необязательно, и&nbsp;нигде содержание романа не&nbsp;выдаётся за&nbsp;содержание фильма.</p>
+
+  <nav class="toc" aria-label="Содержание">
+    <p>Содержание</p>
+    <ol>
+      <li><span>01</span><a href="#s-facts">Фильм, который отказался называться «Мессией»</a></li>
+      <li><span>02</span><a href="#s-before">От героя к вопросу о герое</a></li>
+      <li><span>03</span><a href="#s-author">Режиссёр, который снимает пустыню как приговор</a></li>
+      <li><span>04</span><a href="#s-context">Пряность, империя и недоверие к спасителю</a></li>
+      <li><span>05</span><a href="#s-glossary">Слова, которые пригодятся в зале</a></li>
+      <li><span>06</span><a href="#s-expect">Как о фильме говорили до премьеры</a></li>
+      <li><span>07</span><a href="#s-questions">Восемь вопросов, с которыми стоит сесть в кресло</a></li>
+      <li><span>08</span><a href="#s-prep">Что пересмотреть, а что можно пропустить</a></li>
+      <li><span>09</span><a href="#s-after">Что почитать, когда зажгут свет</a></li>
+    </ol>
+  </nav>
+
+  <article>
+    <section id="s-facts">
+      <p class="kicker">01 · Факты</p>
+      <h2>Фильм, который отказался называться «Мессией»</h2>
+      <p class="first">Официальное название у&nbsp;дистрибьютора — «Дюна: Часть третья», Dune: Part Three; вариант Dune: Messiah в&nbsp;официальных материалах не&nbsp;встречается<sup class="ref"><a href="#src-1">1</a></sup>. Это не&nbsp;канцелярская мелочь, а&nbsp;заявление о&nbsp;намерениях. В&nbsp;интервью начала декабря 2026 года Вильнёв объяснил, что картина «deeply inspired by „Dune Messiah“, but I took big liberties» — глубоко вдохновлена романом, но&nbsp;сделана с&nbsp;большими вольностями, и&nbsp;именно поэтому не&nbsp;носит его имя<sup class="ref"><a href="#src-2">2</a></sup>. В&nbsp;чём состоят вольности, мы здесь обсуждать не&nbsp;будем: это уже территория самого фильма.</p>
+      <p>Официальная аннотация умещается в&nbsp;одну фразу: действие происходит почти через два десятилетия после того, как Пауль Атрейдес захватил власть над Империумом, и&nbsp;теперь безжалостный император должен встретиться с&nbsp;последствиями собственного правления — возвращаются прежние союзники, появляются новые угрозы, в&nbsp;каждой тени таится предательство («Now a&nbsp;ruthless Emperor, Paul must face the consequences of his reign»)<sup class="ref"><a href="#src-1">1</a></sup>. На&nbsp;показе первого тизера в&nbsp;марте 2026 года Вильнёв добавил к&nbsp;этому два важных уточнения: его герой расплачивается за&nbsp;избыток власти, он&nbsp;«an emperor who can see the future, so he's kind of invincible» — император, который видит будущее и&nbsp;оттого почти неуязвим, — а&nbsp;следим мы за&nbsp;теми, кто хочет его свергнуть<sup class="ref"><a href="#src-3">3</a></sup>. Там же режиссёр сказал, что сердцем фильма остаются отношения Пауля и&nbsp;Чани<sup class="ref"><a href="#src-3">3</a></sup>.</p>
+      <p>Сценарий Вильнёв написал вместе с&nbsp;Брайаном&nbsp;К. Воном, автором комиксов «Y: Последний мужчина» и&nbsp;«Сага»; прежние соавторы Джон Спэйтс и&nbsp;Эрик Рот в&nbsp;титрах не&nbsp;значатся<sup class="ref"><a href="#src-1">1</a></sup>. Состав группы одновременно преемственный и&nbsp;обновлённый: монтажёр Джо Уокер, художник-постановщик Патрис Вермет, художник по&nbsp;костюмам Жаклин Уэст, композитор Ханс Циммер, звуковая команда Ричарда Кинга, Гарета Джона, Рона Бартлетта и&nbsp;Дага Хемфилла — все из&nbsp;дилогии<sup class="ref"><a href="#src-4">4</a></sup>. Главная перемена — оператор: Грег Фрейзер, получивший «Оскар» за&nbsp;первую «Дюну», уступил место Линусу Сандгрену («Ла-Ла Ленд», «Человек на&nbsp;Луне»)<sup class="ref"><a href="#src-4">4</a></sup>. В&nbsp;кадре — Тимоти Шаламе, Зендея, Ребекка Фергюсон, Хавьер Бардем, Шарлотта Рэмплинг, а&nbsp;к ним добавились Флоренс Пью, Аня Тейлор-Джой, Джейсон Момоа в&nbsp;роли Хейта и&nbsp;Роберт Паттинсон в&nbsp;роли Скитале<sup class="ref"><a href="#src-1">1</a></sup>.</p>
+      <p>Техническая часть в&nbsp;этот раз сама по&nbsp;себе высказывание. Сандгрен снимал фильм почти целиком на&nbsp;плёнку и&nbsp;сознательно смешивал носители: основная часть — 65&nbsp;мм (Panavision System&nbsp;65), отдельные эпизоды — камерами IMAX 15-perf 70&nbsp;мм со&nbsp;сферической оптикой, сделанной для&nbsp;картины в&nbsp;Atlas Lens&nbsp;Co., часть материала — 16&nbsp;мм, часть — цифровыми камерами IMAX, которые легче и&nbsp;удобнее для&nbsp;ручной съёмки<sup class="ref"><a href="#src-5">5</a></sup>. Кадр скомпонован под&nbsp;2,20:1; в&nbsp;залах IMAX эпизоды, снятые их&nbsp;камерами, раскрываются выше и&nbsp;ниже, до&nbsp;1,90:1 или 1,43:1<sup class="ref"><a href="#src-5">5</a></sup>. Логику выбора Сандгрен описал просто: Вильнёв не&nbsp;боится экспериментировать и&nbsp;поощрял группу брать «the most expressive format for each scene», самый выразительный формат для&nbsp;каждой сцены, — а&nbsp;соотношение 2,20:1 режиссёр любит за&nbsp;то, что оно удерживает внимание на&nbsp;лицах актёров даже на&nbsp;общих планах<sup class="ref"><a href="#src-6">6</a></sup>.</p>
+      <p>Съёмки шли с&nbsp;лета 2025 года в&nbsp;будапештских павильонах Origo и&nbsp;в&nbsp;пустыне Лива в&nbsp;Абу-Даби, где снимали и&nbsp;первые две части<sup class="ref"><a href="#src-7">7</a></sup>. Бюджет студия не&nbsp;раскрывала: оценки в&nbsp;прессе расходятся примерно от&nbsp;200 до&nbsp;270&nbsp;млн долларов без маркетинга, что в&nbsp;любом случае делает третью часть самой дорогой в&nbsp;трилогии<sup class="ref"><a href="#src-8">8</a></sup>. Для&nbsp;сравнения: первая «Дюна» собрала в&nbsp;мире порядка 400&nbsp;млн, вторая — около 715&nbsp;млн<sup class="ref"><a href="#src-9">9</a></sup>. Международный прокат начался 16 декабря 2026 года, североамериканский — 18&nbsp;декабря<sup class="ref"><a href="#src-1">1</a></sup>; в&nbsp;Китае фильм выходит 31&nbsp;декабря<sup class="ref"><a href="#src-10">10</a></sup>. Хронометраж обычно указывают как 150 минут, возрастной рейтинг MPA — PG-13.</p>
+      <p>О&nbsp;регистре фильма создатели говорили ещё на&nbsp;CinemaCon в&nbsp;апреле 2026&nbsp;года. Вильнёв описал эволюцию трилогии так: первый фильм был скорее созерцанием, второй — военным кино, третий — более плотным, напряжённым и&nbsp;жёстким; сам он&nbsp;называет новую картину триллером и&nbsp;обещает, что она напряжённее и&nbsp;эмоциональнее предыдущих<sup class="ref"><a href="#src-11">11</a></sup>. Циммер вернулся к&nbsp;франшизе, но&nbsp;режиссёр предупреждал, что музыка будет тонально совсем другой<sup class="ref"><a href="#src-11">11</a></sup>.</p>
+
+      <blockquote class="pull"><p>«Он стал своим худшим видением»</p><cite>— Тимоти Шаламе о&nbsp;Пауле, CinemaCon, апрель 2026<sup class="ref"><a href="#src-11">11</a></sup></cite></blockquote>
+    </section>
+
+    <section id="s-before">
+      <p class="kicker">02 · Предыстория</p>
+      <h2>От героя к вопросу о&nbsp;герое</h2>
+      <p>Дилогия заканчивается не&nbsp;победой, а&nbsp;катастрофой, замаскированной под&nbsp;победу. Напомню её&nbsp;ход коротко. В&nbsp;«Дюне» (2021) падишах-император Шаддам&nbsp;IV передаёт дому Атрейдесов Арракис — единственный источник пряности-меланжа — и&nbsp;это ловушка: Харконнены при тайной поддержке императорских сардаукаров уничтожают дом, герцог Лето гибнет, Дункан Айдахо погибает, прикрывая отход, а&nbsp;Пауль с&nbsp;матерью Джессикой уходят в&nbsp;пустыню к&nbsp;фрименам<sup class="ref"><a href="#src-12">12</a></sup>. Во&nbsp;второй части (2024) центр тяжести смещается к&nbsp;фрименам: Пауль сближается с&nbsp;Чани, принимает имена Усул и&nbsp;Муад’Диб, Джессика становится Преподобной Матерью и&nbsp;раздувает на&nbsp;юге пророчество о&nbsp;Лисан аль-Гаибе. Выпив Воду Жизни, Пауль видит будущее и&nbsp;выходит к&nbsp;собранию уже как мессия; затем берёт Арракин, убивает барона Харконнена и&nbsp;Фейд-Рауту, низлагает Шаддама и&nbsp;требует руки принцессы Ирулан. Великие дома отказываются его признать — и&nbsp;он&nbsp;приказывает фрименам вести их&nbsp;«в&nbsp;рай», то&nbsp;есть начинает священную войну. Последний кадр отдан Чани, которая не&nbsp;преклоняет колено и&nbsp;уходит в&nbsp;пустыню одна<sup class="ref"><a href="#src-13">13</a></sup>.</p>
+      <p>К&nbsp;третьему фильму остаются открытыми четыре линии: война за&nbsp;пределами Арракиса, начатая финальным приказом; разрыв с&nbsp;Чани — единственной, кто не&nbsp;поверил в&nbsp;мессию; политический брак с&nbsp;Ирулан; и&nbsp;судьба институтов, проигравших при смене власти, — Бене Гессерит, Космической гильдии и&nbsp;Великих домов. Насколько дилогия справилась с&nbsp;антигероической задачей, критика оценивала по-разному: одни писали, что Пауль остаётся протагонистом, но&nbsp;«he is not the hero» — героем он&nbsp;не&nbsp;является<sup class="ref"><a href="#src-14">14</a></sup>, другие возражали, что мрачный колониальный правитель сам по&nbsp;себе ещё не&nbsp;антиколониальная критика<sup class="ref"><a href="#src-15">15</a></sup>. Обе позиции влиятельны и&nbsp;обе спорны — и&nbsp;обе проверяются как раз третьим фильмом.</p>
+
+      <h3>Роман, который опровергает собственный первоисточник</h3>
+      <p>«Мессия Дюны» вышел в&nbsp;1969 году, через четыре года после «Дюны», и&nbsp;устроен принципиально иначе: это короткая книга, политический заговор, разыгранный почти целиком в&nbsp;дворцовых стенах, почти без батальных сцен, на&nbsp;разговорах, интригах и&nbsp;внутреннем монологе героя, который видит будущее и&nbsp;не&nbsp;может из&nbsp;него выбраться<sup class="ref"><a href="#src-16">16</a></sup>. Замысел Герберт объяснил сам в&nbsp;эссе «Dune Genesis» (Omni, июль 1980), сравнив цикл с&nbsp;фугой: «Dune Messiah performs a&nbsp;classic inversion of the theme» — вторая книга проделывает классическое обращение темы, выворачивает «Дюну» наизнанку<sup class="ref"><a href="#src-17">17</a></sup>. Выросло это, по&nbsp;его собственным словам, из&nbsp;убеждения, что супергерои губительны для&nbsp;человечества: власть, сложившаяся вокруг такой фигуры, рано или поздно достаётся обыкновенным людям, склонным ошибаться<sup class="ref"><a href="#src-17">17</a></sup>. Уильям Таупонс в&nbsp;монографии о&nbsp;Герберте формулирует ту&nbsp;же мысль: герои болезненны для&nbsp;общества, а&nbsp;супергерои — катастрофа, потому что их&nbsp;ошибки втягивают в&nbsp;бедствие слишком многих<sup class="ref"><a href="#src-18">18</a></sup>. Историк Даниэль Иммервар приводит и&nbsp;более поздние слова писателя: «Дюна» была устроена так, чтобы впечатать в&nbsp;читателя супергероя, — и&nbsp;его же телевизионный совет: «Don't trust leaders», не&nbsp;доверяйте вождям<sup class="ref"><a href="#src-19">19</a></sup>. Прочтение «Мессии» как намеренного разоблачения героя, подготовленного первой книгой, — исследовательский консенсус. Таупонс отмечает и&nbsp;обратную сторону: читатели-фантасты тогда сочли, что вторая книга не&nbsp;оправдала ожиданий, созданных первой<sup class="ref"><a href="#src-18">18</a></sup>.</p>
+
+      <details class="spoiler">
+        <summary>Спойлер: роман «Мессия Дюны» — завязка и&nbsp;расстановка сил</summary>
+        <p>Спустя годы после восшествия на&nbsp;престол Пауль правит как император-бог. Джихад фрименов охватил вселенную, вокруг Муад’Диба сложились церковь и&nbsp;жречество, культ возглавляет его сестра Алия. Против императора составлен заговор: Преподобная Мать Гайя Елена Мохийам от&nbsp;Бене Гессерит, Навигатор Гильдии Эдрик, лицедел Скитале от&nbsp;Бене Тлейлакс и&nbsp;принцесса Ирулан. Тлейлаксу дарят Паулю гхолу по&nbsp;имени Хейт — тело, выращенное из&nbsp;плоти погибшего Дункана Айдахо, но&nbsp;без его памяти. Ирулан тайно подмешивает Чани противозачаточное средство, чтобы та&nbsp;не&nbsp;родила наследника; зреет и&nbsp;заговор среди самих фрименов. Пауль понимает, что происходит, но&nbsp;видения, показывающие ему будущее, сами загоняют его в&nbsp;предопределённый путь<sup class="ref"><a href="#src-16">16</a></sup>.</p>
+        <figure class="scene">
+          <p class="tc">Роман «Мессия Дюны» <span>· Пауль — о&nbsp;цене джихада</span></p>
+          <blockquote>
+            <p>«Статистика: по&nbsp;скромной оценке, я&nbsp;убил шестьдесят один миллиард, стерилизовал девяносто планет…»</p>
+            <p class="orig" lang="en">Statistics: at a conservative estimate, I've killed sixty-one billion, sterilized ninety planets</p>
+          </blockquote>
+          <figcaption>Текст: Frank Herbert, Dune Messiah (1969), цитируется по&nbsp;сводке фрагментов на&nbsp;gwern.net; перевод здесь — исследовательский. Номер главы и&nbsp;формулировка официального русского перевода не&nbsp;сверены<sup class="ref"><a href="#src-20">20</a></sup>.</figcaption>
+        </figure>
+        <p>Дальше в&nbsp;той же сцене Пауль сравнивает свою статистику с&nbsp;Чингисханом и&nbsp;Гитлером — и&nbsp;сравнение выходит не&nbsp;в&nbsp;их&nbsp;пользу. Это, пожалуй, самый точный ответ на&nbsp;вопрос, зачем Герберту понадобилась вторая книга.</p>
+      </details>
+
+      <details class="spoiler">
+        <summary>Спойлер: роман «Мессия Дюны» — чем всё кончается</summary>
+        <p>Заговорщики применяют «камнежог» — оружие, которое ослепляет Пауля, но&nbsp;он&nbsp;продолжает видеть благодаря провидению и&nbsp;тем доказывает фрименам свою святость. Чани беременеет и&nbsp;умирает в&nbsp;родах, произведя на&nbsp;свет близнецов — Лето&nbsp;II и&nbsp;Ганиму. В&nbsp;гхолу Хейта заложена команда убить императора, она срабатывает — и&nbsp;потрясение возвращает ему память Дункана Айдахо. Скитале предлагает Паулю гхолу Чани в&nbsp;обмен на&nbsp;власть; Пауль отказывается, Скитале погибает. С&nbsp;рождением детей видение будущего обрывается, и&nbsp;слепой император по&nbsp;фрименскому обычаю уходит в&nbsp;пустыню умирать. Регентом становится Алия, Ирулан обещает посвятить жизнь детям, Дункан остаётся рядом с&nbsp;Алией<sup class="ref"><a href="#src-16">16</a></sup>.</p>
+      </details>
+
+      <h3>Почему эту книгу трудно перенести на&nbsp;экран</h3>
+      <p>Трудности следуют прямо из&nbsp;замысла, и&nbsp;их&nbsp;три. Первая — камерность: главные события происходят в&nbsp;разговорах, и&nbsp;кино приходится превращать политическую интригу в&nbsp;зрелище, не&nbsp;растеряв её&nbsp;логики. Вторая — интериорность: большая часть романа разворачивается внутри головы провидца, а&nbsp;Вильнёв в&nbsp;дилогии передавал внутренний мир героя видениями и&nbsp;крупными планами; исследовательница Эми Рэнсом прямо отмечает, что «Villeneuve is notably reliant on the close-up» — он&nbsp;заметно полагается на&nbsp;крупный план<sup class="ref"><a href="#src-21">21</a></sup>. Третья — антиприключенческая структура: протагонист знает исход заранее, и&nbsp;привычный механизм саспенса ломается. Именно эту проблему режиссёр и&nbsp;назвал сам, когда сказал, что его император почти неуязвим<sup class="ref"><a href="#src-3">3</a></sup>.</p>
+      <p>До&nbsp;Вильнёва «Мессию» экранизировали один раз — в&nbsp;мини-сериале «Дети Дюны» (2003), объединившем второй и&nbsp;третий романы; «Дюна» Дэвида Линча (1984) осталась хрестоматийным примером неудачной экранизации, мини-сериал 2000&nbsp;года пересказал первую книгу, а&nbsp;сериал HBO «Дюна: Пророчество» (2024) ушёл к&nbsp;истокам ордена Бене Гессерит за&nbsp;десять тысяч лет до&nbsp;событий цикла<sup class="ref"><a href="#src-21">21</a></sup><sup class="ref"><a href="#src-22">22</a></sup>.</p>
+
+      <details class="spoiler">
+        <summary>Спойлер: мини-сериал «Дети Дюны» (2003)</summary>
+        <p>Первая из&nbsp;трёх серий охватывает события «Мессии»: заговор, гибель Чани в&nbsp;родах, возвращение памяти Дункану и&nbsp;уход ослепшего Пауля в&nbsp;пустыню. Две следующие экранизируют роман «Дети Дюны», где регентство Алии оборачивается тиранией<sup class="ref"><a href="#src-22">22</a></sup>.</p>
+      </details>
+    </section>
+
+    <section id="s-author">
+      <p class="kicker">03 · Автор</p>
+      <h2>Режиссёр, который снимает пустыню как приговор</h2>
+      <p>Фильмография Вильнёва связывает квебекское авторское кино с&nbsp;голливудской фантастикой: «32 августа на&nbsp;Земле» (1998), «Водоворот» (2000), «Политех» (2009), «Пожары» (2010), «Пленницы» и&nbsp;«Враг» (2013), «Убийца» (2015), «Прибытие» (2016), «Бегущий по&nbsp;лезвию&nbsp;2049» (2017) — и&nbsp;дальше «Дюна». Эми Рэнсом в&nbsp;статье об&nbsp;арт-хаусной космической опере Вильнёва описывает его метод как соединение блокбастерной техники космооперы с&nbsp;узнаваемой авторской манерой, а&nbsp;интерес к&nbsp;колониальному угнетению и&nbsp;праву на&nbsp;самоопределение выводит из&nbsp;его квебекской идентичности<sup class="ref"><a href="#src-21">21</a></sup>. Она же перечисляет сквозные мотивы: пустыня, тянущаяся от&nbsp;«32 августа» через «Пожары» к&nbsp;«Убийце»; сны и&nbsp;видения; опора на&nbsp;крупный план<sup class="ref"><a href="#src-21">21</a></sup>. Это влиятельная трактовка, в&nbsp;целом совпадающая с&nbsp;критическим консенсусом.</p>
+      <p>Русскоязычная критика встретила начало цикла сдержаннее. Андрей Карташов писал в&nbsp;«Искусстве кино», что «выигрывая в&nbsp;визуальной части, Вильнёв, как часто с&nbsp;ним бывает, проигрывает в&nbsp;драматургии»<sup class="ref"><a href="#src-23">23</a></sup>. Позиция спорная, но&nbsp;для&nbsp;третьего фильма существенная: он&nbsp;опирается на&nbsp;интригу сильнее двух предыдущих, и&nbsp;проверять его будут именно по&nbsp;драматургии.</p>
+      <p>Из&nbsp;прежних работ режиссёра к&nbsp;этой подготавливают две. «Бегущий по&nbsp;лезвию&nbsp;2049» — как опыт продолжения чужого канона, где сиквел переосмысляет оригинал, а&nbsp;не&nbsp;обслуживает его. «Пожары» и&nbsp;«Убийца» — как кино о&nbsp;насилии, которое передаётся по&nbsp;наследству и&nbsp;которого нельзя остановить личной доброй волей. Обе линии сходятся в&nbsp;истории человека, развязавшего войну и&nbsp;заранее знающего, чем она кончится.</p>
+    </section>
+
+    <section id="s-context">
+      <p class="kicker">04 · Контекст</p>
+      <h2>Пряность, империя и&nbsp;недоверие к&nbsp;спасителю</h2>
+      <p>Герберт писал «Дюну» как экологическую притчу — роман посвящён «сухопутным экологам», а&nbsp;сам автор выступал на&nbsp;первом Дне Земли в&nbsp;1970 году. Но&nbsp;экология у&nbsp;него неотделима от&nbsp;империи: Иммервар показывает, что книга занята властью над территорией вполне конкретно, а&nbsp;не&nbsp;отвлечённо<sup class="ref"><a href="#src-19">19</a></sup>. До&nbsp;того как стать писателем, Герберт работал политическим помощником; решающую роль в&nbsp;замысле сыграли его разговоры с&nbsp;людьми, выросшими в&nbsp;землях народа квилеут на&nbsp;тихоокеанском северо-западе, и&nbsp;предупреждение друга-эколога о&nbsp;том, что белые превратят планету в&nbsp;пустошь<sup class="ref"><a href="#src-19">19</a></sup>. Меланж в&nbsp;этой оптике читается как образ ресурсной колонии: вся галактика зависит от&nbsp;добычи на&nbsp;одной планете, а&nbsp;коренное население исключено из&nbsp;распределения выгоды.</p>
+      <p>Вторая линия — религия как технология власти. Бене Гессерит веками засевает миры пророчествами, и&nbsp;Пауль пользуется подготовленной почвой. Исследовательница Кара Кеннеди, опираясь на&nbsp;биографию «Dreamer of Dune», пишет, что Герберт читал «Семь столпов мудрости» Т.&nbsp;Э. Лоуренса и&nbsp;видел в&nbsp;его судьбе образец того, как чужак может управлять культурой через мессианство<sup class="ref"><a href="#src-24">24</a></sup>. Третья линия связывает первые две: недоверие к&nbsp;харизматическому лидеру, которое «Мессия» выводит на&nbsp;первый план.</p>
+      <p>Отдельный спор идёт об&nbsp;ориентализме — западной привычке изображать Восток экзотическим и&nbsp;пассивным «Другим». Йоср Дриди в&nbsp;статье о&nbsp;«деориентализации „Дюны“» разбирает первый фильм Вильнёва как попытку осовременить и&nbsp;деориентализировать литературный источник и&nbsp;приходит к&nbsp;выводу: «the end might be to de-orientalize Dune, but the means remain orientalist» — цель, возможно, и&nbsp;состоит в&nbsp;том, чтобы освободить «Дюну» от&nbsp;ориентализма, но&nbsp;средства остаются ориенталистскими<sup class="ref"><a href="#src-25">25</a></sup>. Это влиятельная, но&nbsp;спорная позиция; Рэнсом отчасти с&nbsp;ней соглашается и&nbsp;оставляет вопрос открытым до&nbsp;третьей части<sup class="ref"><a href="#src-21">21</a></sup>.</p>
+      <p>Наконец, место дилогии в&nbsp;индустрии. Рэнсом, опираясь на&nbsp;работу Брэдли Шауэра, описывает «стратегии легитимации», которыми большая фантастика отделяет себя от&nbsp;эксплуатационного кино: установка на&nbsp;научную достоверность, политическое содержание, авторская режиссура, арт-хаусная манера повествования<sup class="ref"><a href="#src-21">21</a></sup>. «Дюна» пользуется ими последовательнее любой другой франшизы последних лет. Символично, что третья часть вышла в&nbsp;один день с&nbsp;«Мстителями: Судный день»: в&nbsp;один уик-энд столкнулись две модели блокбастера — авторская трилогия с&nbsp;конечной формой и&nbsp;бесконечная серия с&nbsp;общей вселенной<sup class="ref"><a href="#src-10">10</a></sup>.</p>
+    </section>
+
+    <section id="s-glossary">
+      <p class="kicker">05 · Словарь</p>
+      <h2>Слова, которые пригодятся в&nbsp;зале</h2>
+      <dl class="glossary">
+        <dt>Арракис (Дюна)</dt><dd>Пустынная планета, единственный источник меланжа. Контролировать её&nbsp;значит контролировать империю.</dd>
+        <dt>Меланж (пряность)</dt><dd>Вещество, которое продлевает жизнь, расширяет сознание и&nbsp;позволяет Навигаторам прокладывать путь между звёздами.</dd>
+        <dt>Фримены</dt><dd>Коренные жители пустыни Арракиса; во&nbsp;второй части они становятся армией Пауля.</dd>
+        <dt>Муад’Диб, Лисан аль-Гаиб</dt><dd>Фрименское имя Пауля и&nbsp;титул мессии из&nbsp;пророчества — буквально «голос из&nbsp;внешнего мира».</dd>
+        <dt>Квисатц Хадерах</dt><dd>Цель многовековой селекционной программы Бене Гессерит: мужчина, способный видеть сквозь время.</dd>
+        <dt>Бене Гессерит</dt><dd>Орден, соединяющий политическое влияние, телесные практики и&nbsp;религиозное «миссионерство». Ему подвластен Голос — приказ, которому невозможно не&nbsp;подчиниться.</dd>
+        <dt>Космическая гильдия</dt><dd>Монополист межзвёздных перевозок; её&nbsp;Навигаторы видят безопасный путь благодаря пряности.</dd>
+        <dt>Великие дома и&nbsp;Ландсраад</dt><dd>Аристократические семьи империи и&nbsp;их&nbsp;собрание; во&nbsp;второй части они отказываются признать Пауля императором.</dd>
+        <dt>Джихад, в&nbsp;фильмах «священная война»</dt><dd>Война фрименов во&nbsp;имя Муад’Диба, которую Пауль предвидел в&nbsp;видениях и&nbsp;всё же развязал.</dd>
+        <dt>Ирулан</dt><dd>Дочь Шаддама&nbsp;IV, жена Пауля по&nbsp;политическому расчёту и&nbsp;летописец его правления.</dd>
+        <dt>Алия</dt><dd>Сестра Пауля, получившая память предков ещё до&nbsp;рождения.</dd>
+        <dt>Бене Тлейлакс (тлейлаксу)</dt><dd>Замкнутая генно-технологическая культура; в&nbsp;цикле подробно раскрывается начиная с&nbsp;«Мессии Дюны».</dd>
+        <dt>Лицеделы (Face Dancers)</dt><dd>Тлейлаксианские агенты, способные принимать чужой облик. Из&nbsp;официальных материалов известно, что таков Скитале.</dd>
+        <dt>Гхола</dt><dd>Существо, выращенное из&nbsp;клеток умершего. Маркетинг сообщает лишь, что Хейт — гхола по&nbsp;образу Дункана Айдахо.</dd>
+      </dl>
+    </section>
+
+    <section id="s-expect">
+      <p class="kicker">06 · Ожидания</p>
+      <h2>Как о&nbsp;фильме говорили до&nbsp;премьеры</h2>
+      <p>Первый тизер показали журналистам в&nbsp;залах IMAX в&nbsp;середине марта 2026 года, и&nbsp;реакция была восторженной: рецензенты писали, что не&nbsp;думали, будто Вильнёв способен снять что-то ещё более эпическое<sup class="ref"><a href="#src-26">26</a></sup>. Полноценный трейлер вышел в&nbsp;июле, финальный — осенью; тон разговора задавали сравнения с&nbsp;«Возвращением короля» и&nbsp;ожидание наградной кампании<sup class="ref"><a href="#src-26">26</a></sup>. Это популярная рецепция, а&nbsp;не&nbsp;аргумент, но&nbsp;она объясняет, под&nbsp;каким грузом ожиданий фильм выходил.</p>
+      <p>Отраслевой сюжет строился вокруг даты 18&nbsp;декабря, общей с&nbsp;«Мстителями: Судный день». Прогнозы североамериканского старта колебались от&nbsp;80 до&nbsp;100&nbsp;млн долларов, а&nbsp;совместные мировые сборы двух фильмов за&nbsp;первый уик-энд Deadline оценивал примерно в&nbsp;1,1&nbsp;млрд<sup class="ref"><a href="#src-10">10</a></sup>. Всё это прогнозы, сделанные до&nbsp;выхода; никаких итоговых оценок здесь намеренно нет.</p>
+    </section>
+
+    <section id="s-questions">
+      <p class="kicker">07 · Вопросы</p>
+      <h2>Восемь вопросов, с&nbsp;которыми стоит сесть в&nbsp;кресло</h2>
+      <ol class="questions">
+        <li><strong>Как фильм выстраивает дистанцию между зрителем и&nbsp;Паулем?</strong>Первые две части приближали нас к&nbsp;герою крупными планами и&nbsp;его видениями. Роман требует обратного: научиться смотреть на&nbsp;мессию со&nbsp;стороны. Обратите внимание, чьими глазами показаны ключевые сцены и&nbsp;меняется&nbsp;ли крупность планов, когда Пауль говорит как император.</li>
+        <li><strong>Кто здесь говорит «нет»?</strong>Во&nbsp;второй части голос сомнения принадлежал Чани, и&nbsp;Вильнёв допремьерно называл её&nbsp;отношения с&nbsp;Паулем сердцем нового фильма. Следите, кто сохраняет независимый взгляд и&nbsp;чем это показано — репликой, жестом, монтажом.</li>
+        <li><strong>Как вообще рассказывать триллер о&nbsp;человеке, который знает будущее?</strong>Режиссёр сам назвал своего императора почти неуязвимым. Наблюдайте, на&nbsp;чём держится напряжение: на&nbsp;том, что произойдёт, на&nbsp;том, как это произойдёт, или на&nbsp;том, чего не&nbsp;видит сам провидец.</li>
+        <li><strong>Что меняет смена оператора и&nbsp;смешение форматов?</strong>65&nbsp;мм, плёночный IMAX, 16&nbsp;мм и&nbsp;цифра в&nbsp;одном фильме — это решение о&nbsp;смысле, а&nbsp;не&nbsp;только о&nbsp;технике. Заметьте, где изображение раскрывается на&nbsp;весь экран, а&nbsp;где остаётся в&nbsp;2,20:1, и&nbsp;что объединяет сцены каждой группы.</li>
+        <li><strong>Как архитектура изображает власть?</strong>Вермет строил для&nbsp;дилогии монументальные пространства: брутализм Харконненов, каменные залы Атрейдесов. Посмотрите, чем императорский дворец отличается от&nbsp;прежних интерьеров и&nbsp;подавляет&nbsp;ли он&nbsp;своего хозяина так&nbsp;же, как подданных.</li>
+        <li><strong>Что прозвучит громче — музыка или голос?</strong>Голос Бене Гессерит, гулкий звук пустыни и&nbsp;хоры Циммера были опознавательными знаками дилогии, а&nbsp;партитуру обещали тонально другой. Прислушайтесь, где музыка уступает место тишине и&nbsp;какие мотивы возвращаются из&nbsp;первых частей.</li>
+        <li><strong>Как выглядит религия, ставшая институтом?</strong>Вторая часть показала рождение культа. Спустя почти два десятилетия он&nbsp;должен был превратиться в&nbsp;систему со&nbsp;своими ритуалами, иерархией и&nbsp;экономикой. Смотрите на&nbsp;массовые сцены, на&nbsp;иконографию и&nbsp;на&nbsp;то, как люди произносят имя Муад’Диба.</li>
+        <li><strong>Изменилась&nbsp;ли сама планета?</strong>Для&nbsp;Герберта экология и&nbsp;власть неразделимы. Если действие происходит через много лет после второй части, отмечайте, что стало с&nbsp;пустыней, с&nbsp;водой и&nbsp;с&nbsp;фрименами как народом, а&nbsp;не&nbsp;как армией.</li>
+      </ol>
+    </section>
+
+    <section id="s-prep">
+      <p class="kicker">08 · Подготовка</p>
+      <h2>Что пересмотреть, а&nbsp;что можно пропустить</h2>
+      <p>Обязательное — одно: пересмотреть «Дюну: Часть вторую», особенно последние полчаса (поединок с&nbsp;Фейд-Раутой, низложение Шаддама, приказ о&nbsp;войне и&nbsp;уход Чани). Это 166 минут целиком или полчаса выборочно. Первую «Дюну» (около 155 минут) можно пересмотреть по&nbsp;желанию или ограничиться второй половиной — всё необходимое из&nbsp;неё&nbsp;вторая часть напоминает сама.</p>
+      <p>Роман «Мессия Дюны» читать не&nbsp;обязательно, и&nbsp;он&nbsp;раскрывает сюжет источника целиком: на&nbsp;чтение уйдёт часов восемь-десять, на&nbsp;русском он&nbsp;выходил в&nbsp;АСТ в&nbsp;переводах Ю.&nbsp;Р. Соколова и&nbsp;А.&nbsp;Н. Анваера<sup class="ref"><a href="#src-27">27</a></sup>. Гораздо экономнее эссе Герберта «Dune Genesis»: полчаса чтения, и&nbsp;оно даёт ключ ко&nbsp;всему циклу<sup class="ref"><a href="#src-17">17</a></sup>. Линч, мини-сериалы 2000 и&nbsp;2003 годов и&nbsp;«Пророчество» для&nbsp;понимания фильма не&nbsp;нужны.</p>
+      <p>Выбор зала важнее выбора чтения. Только IMAX покажет эпизоды, снятые камерами IMAX, в&nbsp;расширенном кадре — 1,90:1 или 1,43:1; в&nbsp;обычном зале фильм идёт в&nbsp;2,20:1<sup class="ref"><a href="#src-5">5</a></sup>. Плёночные копии IMAX 70&nbsp;мм идут в&nbsp;ограниченном числе кинотеатров. И&nbsp;ещё: в&nbsp;фильме, где многое построено на&nbsp;интонации Голоса и&nbsp;звуковом дизайне, оригинальная дорожка с&nbsp;субтитрами предпочтительнее дубляжа.</p>
+    </section>
+
+    <section id="s-after">
+      <p class="kicker">09 · После</p>
+      <h2>Что почитать, когда зажгут свет</h2>
+      <ul>
+        <li>Frank Herbert. Dune Genesis // Omni. 1980 — авторское объяснение «фуги» и&nbsp;«обращения темы».</li>
+        <li>William F. Touponce. Frank Herbert. Twayne, 1988 — компактная монография, глава о&nbsp;«Мессии» как развороте героического сюжета.</li>
+        <li>Daniel Immerwahr. The Quileute Dune // Journal of American Studies. 2022 — имперский и&nbsp;коренной контекст цикла.</li>
+        <li>Yosr Dridi. De-orientalizing Dune // Ekphrasis. 2022 — критика ориентализма в&nbsp;экранизации Вильнёва.</li>
+        <li>Amy J. Ransom. Denis Villeneuve's Arthouse Space Opera // Nouvelles Vues. 2026 — Вильнёв между авторским кино и&nbsp;блокбастером.</li>
+        <li>Андрей Карташов. Толкование сновидений // «Искусство кино». 2021 — русская критическая перспектива на&nbsp;начало цикла.</li>
+      </ul>
+    </section>
+
+    <aside class="tldr">
+      <h2>Если коротко</h2>
+      <ul>
+        <li>Фильм называется «Дюна: Часть третья», а&nbsp;не&nbsp;«Мессия Дюны», и&nbsp;Вильнёв объясняет это тем, что взял большие вольности: ждать построчной экранизации не&nbsp;стоит.</li>
+        <li>Роман задуман Гербертом как обращение темы «Дюны» — разоблачение харизматического спасителя. Главная работа зрителя в&nbsp;зале: удержать критическую дистанцию к&nbsp;Паулю.</li>
+        <li>Самые заметные перемены в&nbsp;производстве — новый оператор Линус Сандгрен со&nbsp;смесью 65&nbsp;мм, плёночного IMAX и&nbsp;16&nbsp;мм и&nbsp;соавтор сценария Брайан&nbsp;К. Вон. Самые трудные места источника — камерность и&nbsp;герой, который знает финал.</li>
+      </ul>
+    </aside>
+
+    <section class="sources" id="sources">
+      <h2>Источники</h2>
+      <ol>
+        <li id="src-1">Официальный сайт фильма Dune: Part Three. Warner Bros., 2026 (аннотация, титры, даты проката). <a href="https://www.dunemovie.com/">dunemovie.com</a></li>
+        <li id="src-2">Villeneuve: Why «Dune: Part Three» Isn't Called «Dune Messiah» // The Playlist. 7 декабря 2026. <a href="https://theplaylist.net/denis-villeneuve-dune-part-three-dune-messiah-chani-20261207/">theplaylist.net</a></li>
+        <li id="src-3">Lussier G. How «Dune: Part Three» Is Changing the Entire «Dune» Franchise // Gizmodo. 17 марта 2026. <a href="https://gizmodo.com/how-dune-part-three-is-changing-the-entire-dune-franchise-2000734592">gizmodo.com</a></li>
+        <li id="src-4">Dune: Part Three. Наградная страница Warner Bros. (состав съёмочной группы). <a href="https://www.wbawards.com/film/?film=dune">wbawards.com</a></li>
+        <li id="src-5">DOP Linus Sandgren on filming «Dune: Part Three» // Definition. 2026. <a href="https://definitionmagazine.com/features/dop-linus-sandgren-on-filming-dune-part-three/">definitionmagazine.com</a></li>
+        <li id="src-6">Linus Sandgren on experimenting with formats // Variety India. 2026. <a href="https://varietyindia.com/dune-part-three-cinematographer-linus-sandgren-experimenting-formats-denis-villeneuve-celluloid-digital-imax-camera/">varietyindia.com</a></li>
+        <li id="src-7">Dune: Part Three — производственные сведения // Movienco. 2026 (вторичный источник). <a href="https://www.movienco.co.uk/films/dune-messiah/">movienco.co.uk</a></li>
+        <li id="src-8">Dune: Part 3 Massive Budget Revealed // ComingSoon. 2026 (оценка, со&nbsp;ссылкой на&nbsp;Variety). <a href="https://www.comingsoon.net/movies/news/2231450-dune-part-3-massive-budget-revealed">comingsoon.net</a></li>
+        <li id="src-9">Сборы фильмов франшизы // Box Office Mojo (оценки). <a href="https://www.boxofficemojo.com/showdown/sd2688087556/">boxofficemojo.com</a></li>
+        <li id="src-10">«Avengers: Doomsday» &amp; «Dune 3» Box Office Opening Projection // Deadline. Декабрь 2026. <a href="https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/">deadline.com</a></li>
+        <li id="src-11">CinemaCon 2026: «Dune: Part Three» Roars onto the CinemaCon Stage // The Credits, Motion Picture Association. 15 апреля 2026. <a href="https://www.motionpictures.org/2026/04/cinemacon-2026-dune-part-three-roars-onto-the-cinemacon-stage-in-what-denis-villeneuve-calls-a-thriller/">motionpictures.org</a></li>
+        <li id="src-12">Dune (2021 film) // Wikipedia (энциклопедическая сводка сюжета). <a href="https://en.wikipedia.org/wiki/Dune_(2021_film)">en.wikipedia.org</a></li>
+        <li id="src-13">Dune: Part Two // Wikipedia (энциклопедическая сводка сюжета). <a href="https://en.wikipedia.org/wiki/Dune:_Part_Two">en.wikipedia.org</a></li>
+        <li id="src-14">George S. «Dune: Part Two» Counters the Western Savior Myth // The Progressive. 29 февраля 2024. <a href="https://progressive.org/latest/dune-part-two-counters-the-western-savior-myth-george-20240229/">progressive.org</a></li>
+        <li id="src-15">Opinion: «Dune: Part Two» Fails as Anti-Colonial Critique // Yahoo News. 2024. <a href="https://www.yahoo.com/news/opinion-dune-part-two-fails-202531076.html">yahoo.com</a></li>
+        <li id="src-16">Dune Messiah // Wikipedia (энциклопедическая сводка сюжета романа). <a href="https://en.wikipedia.org/wiki/Dune_Messiah">en.wikipedia.org</a></li>
+        <li id="src-17">Herbert F. Dune Genesis // Omni. Июль 1980. <a href="https://vasil.ludost.net/dunegenesis.pdf">PDF</a></li>
+        <li id="src-18">Touponce W. F. Frank Herbert. Boston: Twayne Publishers, 1988. С.&nbsp;13. <a href="https://gwern.net/doc/fiction/science-fiction/frank-herbert/1988-touponce-frankherbert.pdf">PDF</a></li>
+        <li id="src-19">Immerwahr D. The Quileute Dune: Frank Herbert, Indigeneity, and Empire // Journal of American Studies. Cambridge University Press, 2022. <a href="https://se4n.org/papers/immerwahr-quileute.pdf">PDF</a></li>
+        <li id="src-20">Dune (сводка фрагментов романа) // gwern.net. <a href="https://gwern.net/dune">gwern.net</a></li>
+        <li id="src-21">Ransom A. J. Denis Villeneuve's Arthouse Space Opera: «Dune: Parts One» and «Two» // Nouvelles Vues. 2026. №&nbsp;26. <a href="https://nouvellesvues.org/wp-content/uploads/2026/09/02-Ransom.pdf">PDF</a></li>
+        <li id="src-22">Frank Herbert's Children of Dune // Wikipedia. <a href="https://en.wikipedia.org/wiki/Frank_Herbert%27s_Children_of_Dune">en.wikipedia.org</a></li>
+        <li id="src-23">Карташов А. Толкование сновидений: «Дюна», странный блокбастер Дени Вильнёва // Искусство кино. 17 сентября 2021. <a href="https://kinoart.ru/reviews/dune-2021-review">kinoart.ru</a></li>
+        <li id="src-24">Kennedy K. Lawrence of Arabia, Paul Atreides, and the Roots of Frank Herbert's «Dune» // Reactor. <a href="https://reactormag.com/lawrence-of-arabia-paul-atreides-and-the-roots-of-frank-herberts-dune/">reactormag.com</a></li>
+        <li id="src-25">Dridi Y. De-orientalizing Dune: Storyworld-Building Between Frank Herbert's Novel and Denis Villeneuve's Film // Ekphrasis. 2022. №&nbsp;28&nbsp;(2). С.&nbsp;49–67. <a href="https://www.ekphrasisjournal.ro/docs/R1/28jmr2.pdf">PDF</a></li>
+        <li id="src-26">«Dune: Part 3» Trailer Reactions // SuperHeroHype. 2026 (популярная рецепция). <a href="https://www.superherohype.com/movies/655669-dune-part-3-trailer-teaser-first-reactions">superherohype.com</a></li>
+        <li id="src-27">«Мессия Дюны» — издания на&nbsp;русском // АСТ. <a href="https://ast.ru/book/messiya-dyuny-838698/">ast.ru</a></li>
+      </ol>
+      <details class="unverified">
+        <summary>Что не&nbsp;удалось подтвердить</summary>
+        <p><b>Не&nbsp;открылось при проверке.</b> Материал The Hollywood Reporter об&nbsp;операторской работе и&nbsp;форматах (редирект на&nbsp;платный шлюз) — те&nbsp;же сведения взяты из&nbsp;Definition и&nbsp;Variety India. Страница Warner Bros. Canada, на&nbsp;которую в&nbsp;исследовании опиралась официальная аннотация, никакого синопсиса не&nbsp;содержит: текст аннотации сверен по&nbsp;официальному сайту фильма.</p>
+        <p><b>Бюджет.</b> Оценки расходятся: около 200&nbsp;млн долларов (The New York Times, в&nbsp;пересказе) против 250–270&nbsp;млн (Variety, в&nbsp;пересказе). Официальных цифр студия не&nbsp;публиковала, оригинальные статьи при проверке не&nbsp;открывались.</p>
+        <p><b>Производство.</b> Точные даты съёмочного периода и&nbsp;съёмки в&nbsp;Исландии и&nbsp;Норвегии подтверждаются только второстепенными источниками; сведения о&nbsp;Будапеште и&nbsp;пустыне Лива взяты из&nbsp;вторичного источника.</p>
+        <p><b>Прокат и&nbsp;показы.</b> Хронометраж указывают то&nbsp;как 150, то&nbsp;как 151 минуту. Число залов с&nbsp;плёночными копиями IMAX 70&nbsp;мм и&nbsp;заявление о&nbsp;том, что в&nbsp;расширенном кадре идёт больше часа экранного времени, держатся на&nbsp;слабых источниках и&nbsp;здесь не&nbsp;приводятся. Дата и&nbsp;место мировой премьеры по&nbsp;первоисточникам не&nbsp;сверены. Сведения о&nbsp;прокате и&nbsp;дубляже в&nbsp;России и&nbsp;странах СНГ надёжного подтверждения не&nbsp;получили и&nbsp;в&nbsp;текст не&nbsp;вошли.</p>
+        <p><b>Цитаты и&nbsp;сюжет романа.</b> Реплики из&nbsp;фильмов 2021 и&nbsp;2024 годов не&nbsp;приводятся: сверить их&nbsp;с&nbsp;опубликованными сценариями не&nbsp;удалось. У&nbsp;цитаты о&nbsp;шестидесяти одном миллиарде проверена только приведённая часть; продолжение фразы, номер главы и&nbsp;формулировка официального русского перевода не&nbsp;сверены, а&nbsp;ответная реплика Корбы («верующие») опиралась на&nbsp;читательские заметки и&nbsp;потому опущена. Сюжетные сводки романа, мини-сериала и&nbsp;обеих частей дилогии опираются на&nbsp;энциклопедические источники, а&nbsp;не&nbsp;на&nbsp;академические: как фактура сюжета это приемлемо, как основание для&nbsp;выводов — нет.</p>
+        <p><b>Библиография.</b> В&nbsp;PDF статьи Иммервара том, номер, страницы и&nbsp;DOI нечитаемы, поэтому в&nbsp;списке указаны только журнал и&nbsp;год. Страницы журнала Omni с&nbsp;эссе «Dune Genesis» и&nbsp;выбор между написаниями «inversion of theme» и&nbsp;«inversion of the theme» не&nbsp;уточнены: цитата приведена по&nbsp;доступной копии журнального текста.</p>
+      </details>
+    </section>
+  </article>
+</main>
+
+<footer>Эссе подготовлено по материалам исследования; источники — выше. <a href="../../">Все эссе</a></footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.querySelector('.theme');
+  try{var s=localStorage.getItem('theme'); if(s) root.setAttribute('data-theme',s);}catch(e){}
+  btn.addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme') ||
+      (window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    var next=cur==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next);}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
